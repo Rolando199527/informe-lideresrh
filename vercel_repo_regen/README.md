@@ -1,0 +1,1 @@
+Repo listo para Vercel. Subir a GitHub, configurar DATABASE_URL y desplegar.

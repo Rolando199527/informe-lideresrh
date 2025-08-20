@@ -1,0 +1,14 @@
+{
+  "name": "informes-vercel",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Vercel builds functions/static automatically'",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
